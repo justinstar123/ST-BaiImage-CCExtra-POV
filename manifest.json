@@ -7,7 +7,7 @@
   ],
   "js": "dist/index.js",
   "author": "J-orbit-S",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "homePage": "https://github.com/J-orbit-S/ST-BaiImage-CCExtra",
   "auto_update": false,
   "minimum_client_version": "1.12.13"

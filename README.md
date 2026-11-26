@@ -34,6 +34,7 @@ https://github.com/justinstar123/ST-BaiImage-CCExtra-POV
 | 观察者（镜头） | 男主 | 女主 |
 | characters[] | 只有女主 | 只有男主 |
 | 他在下 / 她在下 | 他在上方 → `from above` | 她在下方 → `from below` |
+| 默认景别 | `upper body`（带她的上半身） | `upper body`（带她的胸口与锁骨） |
 | 禁止 | `high-angle pov` | 把 `high-angle pov` 当默认 |
 
 完整规则（v0.2.8）：
@@ -54,5 +55,5 @@ https://github.com/justinstar123/ST-BaiImage-CCExtra-POV
 ## 说明
 
 - 两个按钮只影响**本次请求的任务备注**，不修改柏宝绘的任何设置；不点就与上游行为一致。
-- 版本号：本仓库 `0.2.8`；上游锚点 `0.2.6`。
+- 版本号：本仓库 `0.2.9`；上游锚点 `0.2.6`。
 - 仅发布构建产物（`dist/index.js`），源码改动见上表。
